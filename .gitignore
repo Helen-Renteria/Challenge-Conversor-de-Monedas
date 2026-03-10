@@ -1,0 +1,13 @@
+# Archivos compilados
+out/
+
+# Dependencias
+lib/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+run.bat
